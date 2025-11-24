@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login page</title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.6.0/css/all.min.css">
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+    <section class="card-container">
+        <div class="card flipped" id="card">
+            <div class="log">
+                <form action="">
+                    <h1>Signup Form</h1>
+                    <div class="input-box">
+                        <input type="text" placeholder="FIRST NAME" required>
+                    </div>
+        
+                     <div class="input-box">
+                        <input type="text" placeholder="LAST NAME" required>
+                    </div>
+        
+                     <div class="input-box">
+                        <input type="text" placeholder="GENDER" required>
+                    </div>
+        
+                    <div class="input-box">
+                        <input type="TEXT" placeholder="PHONE NUMBER" required>
+                    </div>
+        
+                     <div class="input-box">
+                        <input type="email" placeholder="abc@email.com" required>
+                    </div>
+        
+                    <div class="input-box">
+                        <input  type="password" id="password"   placeholder="PASSWORD"  required>
+                        <div class="eye-holder">
+                            <!-- <i class="fa-solid fa-eye-slash"></i> -->
+                            <i id="toggleEye" class="fa-solid fa-eye "></i>
+                        </div>
+                    </div>
+
+                    <div class="input-box">
+                        <input  type="password" id="confirmpassword"   placeholder="CONFIRM PASSWORD"  required>
+                        <div class="eye-holder">
+                            <!-- <i class="fa-solid fa-eye-slash"></i> -->
+                            <i id="eyelash" class="fa-solid fa-eye "></i>
+                        </div>
+                    </div>
+                    
+                    <div class="user">
+                        <label><input type="checkbox" class="regular">A Regular user, click on Log in</label>
+                        <a href="#" class="forgot">Forgot Password</a>
+                    </div>
+        
+                    <button type="submit" class="btn">Sign Up</button>
+                </form>
+            </div>     
+            <div class="cardlog">
+                    <form action="">
+                        <h1>Log in Form</h1>
+
+                        <div class="input-box">
+                            <input type="text" placeholder="USERNAME" required>
+                        </div>
+
+                        <div class="input-box">
+                            <input type="password" placeholder="PASSWORD" required>
+                            <div class="eye-holder">
+                                <!-- <i class="fa-solid fa-eye-slash"></i> -->
+                                <i id="toggleEye" class="fa-solid fa-eye "></i>
+                            </div>
+                        </div>
+                        <button type="submit" class="acl">Log in</button>
+                        <p>Don't have an account, click on Sign up below.</p>
+                    </form>
+            </div>
+        </div>
+        <div class="button" id="small">
+            <h3 id="sign">Sign up</h3>
+            <h3 id="login">Log in</h3>
+        </div>
+    </section>
+
+    <script src="index.js"></script>
+</body>
+</html>
